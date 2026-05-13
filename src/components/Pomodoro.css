@@ -1,0 +1,124 @@
+.pomodoro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding-top: 8px;
+}
+
+.mode-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.mode-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  padding: 6px 20px;
+  border-radius: 20px;
+  font-size: 13px;
+  transition: all 0.15s;
+}
+
+.mode-btn:hover {
+  color: var(--text);
+  border-color: var(--text-dim);
+}
+
+.mode-btn.active {
+  border-width: 2px;
+}
+
+.ring-wrap {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring {
+  position: absolute;
+  top: 0; left: 0;
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: var(--bg3);
+  stroke-width: 8;
+}
+
+.ring-fg {
+  fill: none;
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s linear;
+}
+
+.ring-time {
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  position: relative;
+  line-height: 1;
+}
+
+.ring-label {
+  position: absolute;
+  bottom: 52px;
+  font-size: 12px;
+  color: var(--text-dim);
+  letter-spacing: 3px;
+}
+
+.pomo-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.ctrl-btn {
+  background: var(--accent);
+  border: none;
+  color: #fff;
+  padding: 10px 32px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+
+.ctrl-btn:hover { opacity: 0.85; }
+
+.ctrl-btn.secondary {
+  background: var(--bg3);
+  color: var(--text-dim);
+}
+
+.sessions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.sessions-num {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.text-dim {
+  color: var(--text-dim);
+  font-style: italic;
+}
